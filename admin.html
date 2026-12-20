@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iSaidon — Admin</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">i</span>
+        <span class="brand-text">iSaidon</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="iSaidon.streaming.html">Movies</a>
+        <a href="admin.html" class="active">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="authSection" class="panel narrow">
+      <p class="eyebrow">ADMIN ACCESS</p>
+      <h1>Sign in</h1>
+      <form id="loginForm" class="form-stack">
+        <label class="field">
+          <span>Email</span>
+          <input type="email" id="loginEmail" class="input" required placeholder="admin@example.com" />
+        </label>
+        <label class="field">
+          <span>Password</span>
+          <input type="password" id="loginPassword" class="input" required placeholder="••••••••" />
+        </label>
+        <div class="actions-row">
+          <button type="submit" class="btn btn-primary">Sign in</button>
+        </div>
+      </form>
+      <p id="authStatus" class="status-msg"></p>
+    </section>
+
+    <section id="dashboardSection" class="panel hidden">
+      <div class="panel-header">
+        <div>
+          <p class="eyebrow">SIGNED-IN ADMIN</p>
+          <h1>Manage movies</h1>
+        </div>
+        <button id="logoutBtn" class="btn btn-secondary" type="button">Sign out</button>
+      </div>
+
+      <form id="movieForm" class="form-grid">
+        <label class="field">
+          <span>Movie title</span>
+          <input type="text" id="movieTitleInput" class="input" required />
+        </label>
+
+        <label class="field">
+          <span>Category</span>
+          <input type="text" id="movieCategoryInput" class="input" placeholder="Tamil, Action, Drama..." />
+        </label>
+
+        <label class="field">
+          <span>Poster image URL</span>
+          <input type="url" id="moviePosterInput" class="input" placeholder="https://..." />
+        </label>
+
+        <label class="field">
+          <span>Authorized movie URL</span>
+          <input type="url" id="movieStreamInput" class="input" required placeholder="https://..." />
+        </label>
+
+        <label class="field full-width">
+          <span>Description</span>
+          <textarea id="movieDescriptionInput" class="input textarea" rows="4"></textarea>
+        </label>
+
+        <label class="field">
+          <span>Release year</span>
+          <input type="number" id="movieYearInput" class="input" placeholder="2026" />
+        </label>
+
+        <label class="field">
+          <span>Adsterra Smartlink URL (opens in new tab on Download)</span>
+          <input type="url" id="smartlinkUrlInput" class="input" placeholder="https://..." />
+        </label>
+
+        <div class="actions-row full-width">
+          <button type="submit" class="btn btn-primary">Publish movie</button>
+          <button type="button" id="saveSmartlinkBtn" class="btn btn-secondary">Save smartlink</button>
+          <button type="button" id="clearFormBtn" class="btn btn-secondary">Clear form</button>
+        </div>
+      </form>
+
+      <p id="adminStatus" class="status-msg"></p>
+      <div id="adminMoviesList" class="movies-list"></div>
+    </section>
+  </main>
+
+  <script type="module" src="assets/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iSaidon — Movies</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">i</span>
+        <span class="brand-text">iSaidon</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="iSaidon.streaming.html" class="active">Movies</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel stream-stack" id="streamingPanel">
+      <div class="stream-top">
+        <p class="eyebrow" id="movieCategory">MOVIE</p>
+        <h1 id="movieTitle">Select a movie</h1>
+        <p class="muted" id="movieMeta">Choose a movie from Home to watch or download.</p>
+      </div>
+
+      <!-- Streaming player ABOVE -->
+      <div class="player-box" id="playerBox">
+        <p class="muted">No movie selected.</p>
+      </div>
+
+      <p id="movieDescription" class="description-text"></p>
+
+      <!-- Download button BELOW streaming movie -->
+      <div class="actions-row stream-download-row">
+        <button id="downloadBtn" class="btn btn-primary hidden" type="button">
+          Download
+        </button>
+        <a href="index.html" class="btn btn-secondary">Back to Home</a>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
